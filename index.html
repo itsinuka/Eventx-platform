@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>EventX Platform</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+
+<h1>🎉 EventX</h1>
+
+<p>Corporate Event Management Platform</p>
+
+</header>
+
+<div class="dashboard">
+
+<div class="card">
+<h2 id="eventCount">0</h2>
+<p>Total Events</p>
+</div>
+
+<div class="card">
+<h2 id="upcomingCount">0</h2>
+<p>Upcoming Events</p>
+</div>
+
+</div>
+
+<div class="form-section">
+
+<h2>Create Event</h2>
+
+<input
+type="text"
+id="eventName"
+placeholder="Event Name">
+
+<input
+type="date"
+id="eventDate">
+
+<input
+type="text"
+id="eventVenue"
+placeholder="Venue">
+
+<select id="eventCategory">
+
+<option value="Conference">
+Conference
+</option>
+
+<option value="Workshop">
+Workshop
+</option>
+
+<option value="Seminar">
+Seminar
+</option>
+
+<option value="Networking">
+Networking
+</option>
+
+</select>
+
+<button onclick="addEvent()">
+Create Event
+</button>
+
+</div>
+
+<div>
+
+<h2>Your Events</h2>
+
+<div id="eventList"></div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
